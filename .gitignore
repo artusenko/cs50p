@@ -1,0 +1,46 @@
+#Downloaded sources
+lecture_source_code/
+
+
+##DEFAAULT
+target/
+bin/
+code-style/
+application.log
+.mvn/
+mvn*
+application.properties
+.log
+*.swp
+springConfig.properties
+securityContext.xml
+app-log/
+bin/
+*.bat
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+.netbeans_automatic_build
+nb-configuration.xml
+logs/
+.externalToolBuilders
